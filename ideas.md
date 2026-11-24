@@ -40,6 +40,8 @@ Coconut
 
 Pineapple
 
+Grapes
+
 Cornucopia
 > Creates random fruit?
 > Maybe tarot card like judgement? Destroy one joker create two fruit jokers?
