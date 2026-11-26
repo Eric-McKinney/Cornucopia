@@ -21,7 +21,10 @@ Melon fruits
 Fruits with a pit
 > Peach
 > Plum
-> Cherry
+
+Cherry
+> Cherry pick - special effect on certain card(s) played/discarded? \
+> Cherry bomb - explodes (joker disappears) on some trigger
 
 Berry fruits (one for each suit?)
 > Blueberry - spades
