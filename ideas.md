@@ -48,3 +48,7 @@ Cornucopia
 
 Fruit Basket
 > Bonus for more fruit jokers
+
+Low Hanging Fruit
+> Voucher to increase odds of getting fruit jokers (or maybe let legendary
+> fruit jokers appear in shop)
