@@ -1,0 +1,14 @@
+{
+    "id": "cornucopia",
+    "name": "Cornucopia",
+    "author": ["Eric McKinney"],
+    "description": "Lots of fruit themed jokers",
+    "prefix": "pia",
+    "main_file": "src/pia_main.lua",
+    "priority": 0,
+    "badge_colour": "CC6600",
+    "version": "0.0.0",
+    "dependencies": [
+        "Steamodded (>=26.*)"
+    ]
+}
