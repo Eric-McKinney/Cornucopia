@@ -1,25 +1,25 @@
 # Ideas
 
 An Apple A Day
-> +5 chips +5 mult, +5 to each for every blind beaten until 30 then x2 chips x2 mult
+> +5 chips +5 mult, +5 to each for every blind beaten until 30 then x2 chips x2 mult \
 > Simple but good
 
 Pear
-> Obviously gotta do something with pairs
+> Obviously gotta do something with pairs \
 > Have bradford pear and bartlett pear (then a bonus for having both)
 
 Citrus fruits (idk theme sour...?)
-> Orange
-> Grapefruit
+> Orange \
+> Grapefruit \
 > Lemon
 
 Melon fruits
-> Watermelon
-> Canteloupe
+> Watermelon \
+> Canteloupe \
 > Honeydew
 
 Fruits with a pit
-> Peach
+> Peach \
 > Plum
 
 Cherry
@@ -27,9 +27,9 @@ Cherry
 > Cherry bomb - explodes (joker disappears) on some trigger
 
 Berry fruits (one for each suit?)
-> Blueberry - spades
-> Strawberry - hearts
-> Blackberry - clubs
+> Blueberry - spades \
+> Strawberry - hearts \
+> Blackberry - clubs \
 > Raspberry - diamonds
 
 Kiwi
@@ -46,12 +46,12 @@ Pineapple
 Grapes
 
 Cornucopia
-> Creates random fruit?
+> Creates random fruit? \
 > Maybe tarot card like judgement? Destroy one joker create two fruit jokers?
 
 Fruit Basket
 > Bonus for more fruit jokers
 
 Low Hanging Fruit
-> Voucher to increase odds of getting fruit jokers (or maybe let legendary
+> Voucher to increase odds of getting fruit jokers (or maybe let legendary \
 > fruit jokers appear in shop)
