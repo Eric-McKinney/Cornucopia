@@ -21,15 +21,22 @@ which I'll summarize below:
 An Apple A Day
 > +5 chips +5 mult, +5 to each for every blind beaten
 
-Pear
-> Obviously gotta do something with pairs \
-> Have bradford pear and bartlett pear (then a bonus for having both) \
-> Maybe merge into "Two Pears" with the same effects as each joker individually
+Bradford Pear
+> +0 chips, if hand contains a pair +30 mult, 1 in 2 chance to get -5 chips at
+> end of blind
+
+Bartlett Pear
+> If hand contains a pair, 1.5x mult and 1 in 2 chance to retrigger once
+
+Two Pears
+> Only obtainable by fusing Bradford Pear and Bartlett Pear \
+> +30 mult, 1.5x mult and 1 in 2 chance to retrigger once per pair hand contains
 
 Citrus fruits (idk theme sour...?)
 > Orange \
 > Grapefruit \
-> Lemon
+> Lemon \
+> Lime
 
 Melon fruits
 > Watermelon \
@@ -38,7 +45,8 @@ Melon fruits
 
 Fruits with a pit
 > Peach \
-> Plum
+> Plum \
+> Nectarine
 
 Cherry
 > Cherry pick - special effect on certain card(s) played/discarded? \
