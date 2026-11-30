@@ -2,7 +2,7 @@
 Balatest.TestPlay {
     name = 'apple_one_blind',
     category = { 'jokers', 'apple' },
-    jokers = { 'apple' },
+    jokers = { 'j_pia_apple' },
     execute = function()
         Balatest.play_hand { '2S' }
     end,
@@ -13,7 +13,7 @@ Balatest.TestPlay {
 Balatest.TestPlay {
     name = 'apple_two_blinds',
     category = { 'jokers', 'apple' },
-    jokers = { 'apple' },
+    jokers = { 'j_pia_apple' },
     execute = function()
         Balatest.next_round()
         Balatest.play_hand { '2S' }
@@ -25,7 +25,7 @@ Balatest.TestPlay {
 Balatest.TestPlay {
     name = 'apple_five_blinds',
     category = { 'jokers', 'apple' },
-    jokers = { 'apple' },
+    jokers = { 'j_pia_apple' },
     execute = function()
         Balatest.next_round()
         Balatest.next_round()
