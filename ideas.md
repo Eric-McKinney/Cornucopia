@@ -19,12 +19,12 @@ which I'll summarize below:
 ## Content
 
 An Apple A Day
-> +5 chips +5 mult, +5 to each for every blind beaten until 30 then x2 chips x2 mult \
-> Simple but good
+> +5 chips +5 mult, +5 to each for every blind beaten
 
 Pear
 > Obviously gotta do something with pairs \
-> Have bradford pear and bartlett pear (then a bonus for having both)
+> Have bradford pear and bartlett pear (then a bonus for having both) \
+> Maybe merge into "Two Pears" with the same effects as each joker individually
 
 Citrus fruits (idk theme sour...?)
 > Orange \
