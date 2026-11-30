@@ -11,7 +11,7 @@ SMODS.Joker {
         name = 'An Apple A Day',
         text = {
             "{C:chips}+#1#{} Chips {C:mult}+#2#{} Mult",
-            "Gains {C:chips}+#3#{} {C:mult}+#3#{} Mult when {C:attention}Blind{} is selected"
+            "Gains {C:chips}+#3#{} Chips {C:mult}+#3#{} Mult when {C:attention}Blind{} is selected"
         }
     },
     config = {
