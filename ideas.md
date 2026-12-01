@@ -7,7 +7,7 @@ Try not to have more than one or two mechanics in a card/voucher/whatever. Be
 careful about adding packs or messing with existing pools of cards like
 legendary jokers bc diluting them could ruin the experience. I essentially
 agree with all of the points brought up in Bakery's
-[PHILOSOPHY.md](github.com/BakersDozenBagels/BalatroBakery/blob/main/PHILOSOPHY.md)
+[PHILOSOPHY.md](https://github.com/BakersDozenBagels/BalatroBakery/blob/main/PHILOSOPHY.md)
 which I'll summarize below:
 
 - what I said above
