@@ -59,3 +59,66 @@ SMODS.Joker {
         end
     end
 }
+
+SMODS.Joker {
+    key = 'bradford_pear',
+    atlas = 'atlas',
+    pos = { x = 1, y = 0 },
+    rarity = 2,
+    cost = 4,
+    discovered = true,
+    blueprint_compat = true,
+    eternal_compat = true,
+    perishable_compat = true,
+    loc_txt = {
+        name = 'Bradford Pear',
+        text = {
+            "{C:chips}#1#{} Chips",
+            "{C:mult}+#2#{} Mult if played hand contains a {C:attention}Pair{}",
+            "{C:green}#3# in #4#{} chance this card gets {C:chips}#5#{} Chips at the end of round"
+        }
+    },
+    config = {
+        extra = {
+            chips = 0,
+            mult = 30,
+            numerator = 1,
+            denominator = 2,
+            chips_decrease = -5
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        local numerator, denominator = SMODS.get_probability_vars(card,
+            card.ability.extra.numerator, card.ability.extra.denominator)
+        return {
+            vars = {
+                card.ability.extra.chips,
+                card.ability.extra.mult,
+                numerator,
+                denominator,
+                card.ability.extra.chips_decrease,
+            }
+        }
+    end,
+    calculate = function(self, card, context)
+        if context.joker_main then
+            local extra_mult = 0
+            if next(context.poker_hands['Pair']) then
+                extra_mult = card.ability.extra.mult
+            end
+            return { chips = card.ability.extra.chips, mult = extra_mult }
+        end
+        if context.end_of_round and not context.game_over and context.main_eval and not context.blueprint then
+            if SMODS.pseudorandom_probability(card, 'bradford pear seed',
+                                              card.ability.extra.numerator,
+                                              card.ability.extra.denominator) then
+                SMODS.scale_card(card, {
+                    ref_value = 'chips',
+                    scalar_value = 'chips_decrease',
+                    message_key = 'a_chips',
+                    message_colour = G.C.CHIPS
+                })
+            end
+        end
+    end
+}
