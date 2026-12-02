@@ -38,3 +38,28 @@ Balatest.TestPlay {
     end
 }
 --#endregion
+
+--#region Bradford Pear
+Balatest.TestPlay {
+    name = 'bradford_pear_high_card',
+    category = { 'jokers', 'bradford_pear' },
+    jokers = { 'j_pia_bradford_pear' },
+    execute = function()
+        Balatest.play_hand { '2S' }
+    end,
+    assert = function()
+        Balatest.assert_chips(7)
+    end
+}
+Balatest.TestPlay {
+    name = 'bradford_pear_pair',
+    category = { 'jokers', 'bradford_pear' },
+    jokers = { 'j_pia_bradford_pear' },
+    execute = function()
+        Balatest.play_hand { '2S', '2D' }
+    end,
+    assert = function()
+        Balatest.assert_chips(14 * 32)
+    end
+}
+--#endregion
