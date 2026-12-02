@@ -7,6 +7,14 @@ SMODS.Atlas {
 
 SMODS.Joker {
     key = 'apple',
+    atlas = 'atlas',
+    pos = { x = 0, y = 0 },
+    rarity = 2,
+    cost = 6,
+    discovered = true,
+    blueprint_compat = true,
+    eternal_compat = true,
+    perishable_compat = true,
     loc_txt = {
         name = 'An Apple A Day',
         text = {
@@ -30,11 +38,6 @@ SMODS.Joker {
             }
         }
     end,
-    discovered = true,
-    rarity = 1,
-    atlas = 'atlas',
-    pos = { x = 0, y = 0 },
-    cost = 2,
     calculate = function(self, card, context)
         if context.joker_main then
             return { chips = card.ability.extra.chips, mult = card.ability.extra.mult }
