@@ -1,6 +1,6 @@
 SMODS.Atlas {
     key = 'atlas',
-    path = 'apple.png',
+    path = 'atlas.png',
     px = 71,
     py = 95
 }
