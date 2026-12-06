@@ -41,12 +41,14 @@ Citrus fruits (idk theme sour...?)
 Melon fruits
 > Watermelon \
 > Canteloupe \
-> Honeydew
+> Honeydew \
+> True melon (all melons combined like exodia) aka cucumis melo
 
 Fruits with a pit
 > Peach \
 > Plum \
-> Nectarine
+> Nectarine \
+> Avocado
 
 Cherry
 > Cherry pick - special effect on certain card(s) played/discarded? \
@@ -63,6 +65,8 @@ Kiwi
 
 Mango
 > Always awesome
+> +5 gold per gold card in deck at end of round \
+> Maybe add some reference to stone card or destoning (spectral stone to gold card?)
 
 Coconut
 > Starts normal and you crack it open somehow?
@@ -70,6 +74,16 @@ Coconut
 Pineapple
 
 Grapes
+> Perishable like popcorn/bean/ice cream
+
+Pumpkin
+> Maybe ceremonial dagger carves it
+
+Dragon Fruit
+> Nothingburger - I don't like them lol
+
+Star Fruit
+> 5 theme (5 cards played or 5 of a kind)
 
 Cornucopia
 > Creates random fruit? \
@@ -78,6 +92,8 @@ Cornucopia
 Fruit Basket
 > Bonus for more fruit jokers
 
-Low Hanging Fruit
-> Voucher to increase odds of getting fruit jokers (or maybe let legendary \
-> fruit jokers appear in shop)
+Fruit Merchant
+> Fruit jokers are more likely to appear in shop
+
+Low Hanging Fruit (second voucher)
+> Let legendary (fruit?) jokers appear in shop
