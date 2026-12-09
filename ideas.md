@@ -54,36 +54,58 @@ Cherry
 > Cherry pick - special effect on certain card(s) played/discarded? \
 > Cherry bomb - explodes (joker disappears) on some trigger
 
-Berry fruits (one for each suit?)
-> Blueberry - spades \
-> Strawberry - hearts \
-> Blackberry - clubs \
-> Raspberry - diamonds
+Blueberry
+> Blue seals now give negative planets
+
+Strawberry
+> Red seals retrigger one additional time
+
+Blackberry
+> Purple seals always give emperor
+
+Raspberry
+> Every 5 hands add a red seal to the leftmost scoring card
+
+Blue Raspberry
+> Like raspberry but for blue seals
+
+Calamansi
+> Gold seals also give 1.1x money
+
+Physalis (goldberry)
+> Adds gold seals similar to raspberry
+
+Grapes
+> Add purple seals similar to raspberry
 
 Kiwi
 > Nutritious but rarer, not for every build
 
 Mango
 > Always awesome
-> +5 gold per gold card in deck at end of round \
+> +3 gold per gold card in deck at end of round \
 > Maybe add some reference to stone card or destoning (spectral stone to gold card?)
 
 Coconut
 > Starts normal and you crack it open somehow?
 
 Pineapple
-
-Grapes
-> Perishable like popcorn/bean/ice cream
+> xmult for money like bootstraps
 
 Pumpkin
 > Maybe ceremonial dagger carves it
 
 Dragon Fruit
 > Nothingburger - I don't like them lol
+> Jimbo for chips
 
 Star Fruit
 > 5 theme (5 cards played or 5 of a kind)
+> 5s give 1.5x mult
+
+Pomegranate
+
+Kiwano
 
 Cornucopia
 > Creates random fruit? \
