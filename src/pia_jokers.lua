@@ -5,6 +5,12 @@ SMODS.Atlas {
     py = 95
 }
 
+SMODS.current_mod.optional_features = function()
+    return {
+        retrigger_joker = true
+    }
+end
+
 SMODS.Joker {
     key = 'apple',
     atlas = 'atlas',
@@ -119,6 +125,57 @@ SMODS.Joker {
                     message_colour = G.C.CHIPS
                 })
             end
+        end
+    end
+}
+
+SMODS.Joker {
+    key = 'bartlett_pear',
+    atlas = 'atlas',
+    pos = { x = 2, y = 0 },
+    rarity = 2,
+    cost = 5,
+    discovered = true,
+    blueprint_compat = true,
+    eternal_compat = true,
+    perishable_compat = true,
+    loc_txt = {
+        name = 'Bartlett Pear',
+        text = {
+            "{X:mult,C:white}X#1#{} Mult if hand contains a {C:attention}Pair{}",
+            "{C:green}#2# in #3#{} chance to retrigger once"
+        }
+    },
+    config = {
+        extra = {
+            xmult = 1.5,
+            numerator = 1,
+            denominator = 2
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        local numerator, denominator = SMODS.get_probability_vars(card,
+            card.ability.extra.numerator, card.ability.extra.denominator)
+        return {
+            vars = {
+                card.ability.extra.xmult,
+                numerator,
+                denominator
+            }
+        }
+    end,
+    calculate = function(self, card, context)
+        if context.joker_main and next(context.poker_hands['Pair']) then
+            return { xmult = card.ability.extra.xmult }
+        end
+        if context.retrigger_joker_check and context.other_card == card then
+            local reps = 0
+            if SMODS.pseudorandom_probability(card, 'bartlett pear seed',
+                                              card.ability.extra.numerator,
+                                              card.ability.extra.denominator) then
+                reps = 1
+            end
+            return { repetitions = reps }
         end
     end
 }
