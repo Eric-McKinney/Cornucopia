@@ -112,3 +112,61 @@ Balatest.TestPlay {
     end
 }
 --#endregion
+
+--#region Bartlett Pear
+Balatest.TestPlay {
+    name = 'bartlett_pear_high_card',
+    category = { 'jokers', 'bartlett_pear' },
+    jokers = { 'j_pia_bartlett_pear' },
+    execute = function()
+        Balatest.play_hand { '2S' }
+    end,
+    assert = function()
+        Balatest.assert_chips(7)
+    end
+}
+Balatest.TestPlay {
+    name = 'bartlett_pear_pair',
+    category = { 'jokers', 'bartlett_pear' },
+    jokers = { 'j_pia_bartlett_pear', 'j_oops' },
+    execute = function()
+        Balatest.play_hand { '2S', '2D' }
+    end,
+    assert = function()
+        Balatest.assert_chips(14 * 2 * 1.5 * 1.5)
+    end
+}
+Balatest.TestPlay {
+    name = 'bartlett_pear_pair_jimbo',
+    category = { 'jokers', 'bartlett_pear' },
+    jokers = { 'j_joker', 'j_pia_bartlett_pear', 'j_oops' },
+    execute = function()
+        Balatest.play_hand { '2S', '2D' }
+    end,
+    assert = function()
+        Balatest.assert_chips(14 * 6 * 1.5 * 1.5)
+    end
+}
+Balatest.TestPlay {
+    name = 'bartlett_pear_four_of_a_kind',
+    category = { 'jokers', 'bartlett_pear' },
+    jokers = { 'j_pia_bartlett_pear', 'j_oops' },
+    execute = function()
+        Balatest.play_hand { '2S', '2D', '2C', '2H' }
+    end,
+    assert = function()
+        Balatest.assert_chips(68 * 7 * 1.5 * 1.5)
+    end
+}
+Balatest.TestPlay {
+    name = 'bartlett_pear_straight',
+    category = { 'jokers', 'bartlett_pear' },
+    jokers = { 'j_pia_bartlett_pear', 'j_oops' },
+    execute = function()
+        Balatest.play_hand { '2S', '3D', '4S', '5D', '6C' }
+    end,
+    assert = function()
+        Balatest.assert_chips(50 * 4)
+    end
+}
+--#endregion
