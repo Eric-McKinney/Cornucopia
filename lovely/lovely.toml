@@ -1,0 +1,17 @@
+[manifest]
+version = "0.0.0"
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = '''
+local card = create_card(card_type,G.consumeables, nil, nil, nil, nil, _planet, 'blusl')
+'''
+position = "after"
+payload = '''
+if next(SMODS.find_card('j_pia_blueberry')) then
+    card:set_edition('e_negative')
+end
+'''
+match_indent = true
