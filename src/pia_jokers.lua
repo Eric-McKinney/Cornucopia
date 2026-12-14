@@ -32,7 +32,7 @@ SMODS.Joker {
         extra = {
             chips = 0,
             mult = 0,
-            increase = 5
+            increase = 2
         }
     },
     loc_vars = function(self, info_queue, card)
