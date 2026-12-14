@@ -51,8 +51,9 @@ Fruits with a pit
 > Avocado
 
 Cherry
-> Cherry pick - special effect on certain card(s) played/discarded? \
-> Cherry bomb - explodes (joker disappears) on some trigger
+> Picky eater - voucher that adds a free reroll to the shop \
+> Cherry pick - ^ 2nd level voucher: legendary jokers available in shop (1-5% odds) \
+> Cherry bomb - Joker explodes on next blind, scoring 3/4 blind value
 
 Blueberry
 > Blue seals now give negative planets
@@ -64,22 +65,25 @@ Blackberry
 > Purple seals always give emperor
 
 Raspberry
-> Every 5 hands add a red seal to the leftmost scoring card
+> Every 50 cards played add a red seal to the leftmost scoring card
 
 Blue Raspberry
-> Like raspberry but for blue seals
+> Like raspberry but for blue seals (40 cards played bc blue seal slightly weaker)
 
 Calamansi
 > Gold seals also give 1.1x money
 
 Physalis (goldberry)
-> Adds gold seals similar to raspberry
+> Adds gold seals similar to raspberry (30 cards played maybe bc gold seal
+> doesn't help score)
 
 Grapes
-> Add purple seals similar to raspberry
+> Add purple seals similar to raspberry (40 cards played like blue raspberry)
 
 Kiwi
-> Nutritious but rarer, not for every build
+> Bloons reference: destroy random card in hand every 6 cards played (with
+> "Pop!" message displayed and maybe even pop sfx) get $1 or $3 if card was
+> enhanced
 
 Mango
 > Always awesome
@@ -104,6 +108,10 @@ Star Fruit
 > 5s give 1.5x mult
 
 Pomegranate
+> 1 in 2 chance to prevent death (expires with oops, get access to ambrosia)
+
+Ambrosia
+> Alt death condition: need to reach income thresholds instead of point thresholds to live
 
 Kiwano
 
@@ -112,10 +120,16 @@ Cornucopia
 > Maybe tarot card like judgement? Destroy one joker create two fruit jokers?
 
 Fruit Basket
-> Bonus for more fruit jokers
+> 1X Mult, Gets additional 1X Mult for every fruit joker
 
 Fruit Merchant
 > Fruit jokers are more likely to appear in shop
 
 Low Hanging Fruit (second voucher)
 > Let legendary (fruit?) jokers appear in shop
+
+Fruit Deck
+> Start with Fruit Merchant voucher
+
+Picky Deck
+> Start with Picky Eater voucher
