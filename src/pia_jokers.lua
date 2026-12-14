@@ -176,3 +176,22 @@ SMODS.Joker {
         end
     end
 }
+
+SMODS.Joker {
+    key = 'blueberry',
+    atlas = 'atlas',
+    pos = { x = 3, y = 0 },
+    rarity = 3,
+    cost = 8,
+    discovered = true,
+    blueprint_compat = false,
+    eternal_compat = true,
+    perishable_compat = true,
+    loc_txt = {
+        name = 'Blueberry',
+        text = {
+            "{C:blue}Blue Seals{} create {C:dark_edition}Negative{} {C:planet}Planet{} cards"
+        }
+    }
+    -- see lovely/lovely.toml for patch to blue seal that does the rest
+}
