@@ -168,14 +168,11 @@ SMODS.Joker {
         if context.joker_main and next(context.poker_hands['Pair']) then
             return { xmult = card.ability.extra.xmult }
         end
-        if context.retrigger_joker_check and context.other_card == card then
-            local reps = 0
-            if SMODS.pseudorandom_probability(card, 'bartlett pear seed',
-                                              card.ability.extra.numerator,
-                                              card.ability.extra.denominator) then
-                reps = 1
-            end
-            return { repetitions = reps }
+        if context.retrigger_joker_check and context.other_card == card and
+            SMODS.pseudorandom_probability(card, 'bartlett pear seed',
+                                           card.ability.extra.numerator,
+                                           card.ability.extra.denominator) then
+            return { repetitions = 1 }
         end
     end
 }
