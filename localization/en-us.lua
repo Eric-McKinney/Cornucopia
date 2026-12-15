@@ -29,6 +29,12 @@ return {
                     "{C:blue}Blue Seals{} create {C:dark_edition}Negative{} {C:planet}Planet{} cards"
                 }
             },
+            j_pia_pomegranate = {
+                name = 'Pomegranate',
+                text = {
+                    "{C:green}#1# in #2#{} chance to prevent Death"
+                }
+            },
         }
     },
     misc = {

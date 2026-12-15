@@ -167,3 +167,61 @@ SMODS.Joker {
     perishable_compat = true,
     -- see lovely/lovely.toml for patch to blue seal that does the rest
 }
+
+SMODS.Joker {
+    key = 'pomegranate',
+    atlas = 'atlas',
+    pos = { x = 4, y = 0 },
+    rarity = 1,
+    cost = 3,
+    discovered = true,
+    blueprint_compat = false,
+    eternal_compat = false,
+    perishable_compat = true,
+    config = {
+        extra = {
+            numerator = 1,
+            denominator = 2
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        local numerator, denominator = SMODS.get_probability_vars(card,
+            card.ability.extra.numerator, card.ability.extra.denominator)
+        return {
+            vars = {
+                numerator,
+                denominator
+            }
+        }
+    end,
+    calculate = function(self, card, context)
+        if context.end_of_round and context.game_over and context.main_eval and
+            SMODS.pseudorandom_probability(card, 'pomegranate seed',
+                                           card.ability.extra.numerator,
+                                           card.ability.extra.denominator) then
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    G.hand_text_area.blind_chips:juice_up()
+                    G.hand_text_area.game_chips:juice_up()
+                    return true
+                end
+            }))
+            local numerator, denominator = SMODS.get_probability_vars(card,
+                card.ability.extra.numerator, card.ability.extra.denominator)
+            if numerator / denominator >= 1 then
+                G.E_MANAGER:add_event(Event({
+                    func = function()
+                        play_sound('tarot1')
+                        SMODS.destroy_cards(card, { bypass_eternal = true })
+                        return true
+                    end
+                }))
+            end
+            return {
+                message = localize('k_saved_ex'),
+                saved = 'ph_pia_pomegranate',
+                colour = G.C.RED
+            }
+        end
+    end
+}
