@@ -170,3 +170,69 @@ Balatest.TestPlay {
     end
 }
 --#endregion
+
+--#region Blueberry
+set_all_blue_seal = function()
+    for _, card in ipairs(G.playing_cards) do
+        card:set_seal('Blue')
+    end
+end
+assert_planets = function(qty, key, edition)
+    Balatest.assert(#G.consumeables.cards == qty)
+    for i = 1, qty do
+        local card = G.consumeables.cards[i]
+        Balatest.assert(card.config.center.key == key)
+        if not edition then
+            Balatest.assert(not card.edition)
+        else
+            Balatest.assert(card.edition.key == edition)
+        end
+    end
+end
+Balatest.TestPlay {
+    name = 'no_blueberry_plain_blue_seal_four_of_a_kind',
+    category = { 'jokers', 'blueberry' },
+    execute = function()
+        set_all_blue_seal()
+        Balatest.play_hand { 'As', 'Ac', 'Ah', 'Ad' }
+    end,
+    assert = function()
+        assert_planets(2, 'c_mars')
+    end
+}
+Balatest.TestPlay {
+    name = 'no_blueberry_plain_blue_seal_full_house',
+    category = { 'jokers', 'blueberry' },
+    execute = function()
+        set_all_blue_seal()
+        Balatest.play_hand { 'As' , 'Ac', 'Ah', 'Ks', 'Kc' }
+    end,
+    assert = function()
+        assert_planets(2, 'c_earth')
+    end
+}
+Balatest.TestPlay {
+    name = 'blueberry_four_of_a_kind',
+    category = { 'jokers', 'blueberry' },
+    jokers = { 'j_pia_blueberry' },
+    execute = function()
+        set_all_blue_seal()
+        Balatest.play_hand { 'As', 'Ac', 'Ah', 'Ad' }
+    end,
+    assert = function()
+        assert_planets(52 - 4, 'c_mars', 'e_negative')
+    end
+}
+Balatest.TestPlay {
+    name = 'blueberry_full_house',
+    category = { 'jokers', 'blueberry' },
+    jokers = { 'j_pia_blueberry' },
+    execute = function()
+        set_all_blue_seal()
+        Balatest.play_hand { 'As', 'Ac', 'Ah', 'Ks', 'Kc' }
+    end,
+    assert = function()
+        assert_planets(52 - 5, 'c_earth', 'e_negative')
+    end
+}
+--#endregion
