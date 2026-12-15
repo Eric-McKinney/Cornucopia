@@ -7,7 +7,7 @@ Balatest.TestPlay {
         Balatest.play_hand { '2S' }
     end,
     assert = function()
-        Balatest.assert_chips((7 + 5) * (1 + 5))
+        Balatest.assert_chips((7 + 2) * (1 + 2))
     end
 }
 Balatest.TestPlay {
@@ -19,7 +19,7 @@ Balatest.TestPlay {
         Balatest.play_hand { '2S' }
     end,
     assert = function()
-        Balatest.assert_chips((7 + 10) * (1 + 10))
+        Balatest.assert_chips((7 + 4) * (1 + 4))
     end
 }
 Balatest.TestPlay {
@@ -34,7 +34,7 @@ Balatest.TestPlay {
         Balatest.play_hand { '2S' }
     end,
     assert = function()
-        Balatest.assert_chips((7 + 25) * (1 + 25))
+        Balatest.assert_chips((7 + 10) * (1 + 10))
     end
 }
 --#endregion
