@@ -21,13 +21,6 @@ SMODS.Joker {
     blueprint_compat = true,
     eternal_compat = true,
     perishable_compat = true,
-    loc_txt = {
-        name = 'An Apple A Day',
-        text = {
-            "{C:chips}+#1#{} Chips {C:mult}+#2#{} Mult",
-            "Gains {C:chips}+#3#{} Chips {C:mult}+#3#{} Mult when {C:attention}Blind{} is selected"
-        }
-    },
     config = {
         extra = {
             chips = 0,
@@ -76,14 +69,6 @@ SMODS.Joker {
     blueprint_compat = true,
     eternal_compat = true,
     perishable_compat = true,
-    loc_txt = {
-        name = 'Bradford Pear',
-        text = {
-            "{C:chips}#1#{} Chips",
-            "{C:mult}+#2#{} Mult if played hand contains a {C:attention}Pair{}",
-            "{C:green}#3# in #4#{} chance this card gets {C:chips}#5#{} Chips at the end of round"
-        }
-    },
     config = {
         extra = {
             chips = 0,
@@ -139,13 +124,6 @@ SMODS.Joker {
     blueprint_compat = true,
     eternal_compat = true,
     perishable_compat = true,
-    loc_txt = {
-        name = 'Bartlett Pear',
-        text = {
-            "{X:mult,C:white}X#1#{} Mult if hand contains a {C:attention}Pair{}",
-            "{C:green}#2# in #3#{} chance to retrigger once"
-        }
-    },
     config = {
         extra = {
             xmult = 1.5,
@@ -187,11 +165,5 @@ SMODS.Joker {
     blueprint_compat = false,
     eternal_compat = true,
     perishable_compat = true,
-    loc_txt = {
-        name = 'Blueberry',
-        text = {
-            "{C:blue}Blue Seals{} create {C:dark_edition}Negative{} {C:planet}Planet{} cards"
-        }
-    }
     -- see lovely/lovely.toml for patch to blue seal that does the rest
 }
