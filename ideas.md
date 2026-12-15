@@ -94,7 +94,7 @@ Coconut
 > Starts normal and you crack it open somehow?
 
 Pineapple
-> xmult for money like bootstraps
+> xmult for money like bootstraps (0.2X per every $5?)
 
 Pumpkin
 > Maybe ceremonial dagger carves it
